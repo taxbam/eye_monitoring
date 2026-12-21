@@ -1,0 +1,10 @@
+Flask
+opencv-python
+ultralytics
+paho-mqtt
+
+# Raspberry Pi hardware dependencies (not installed on Windows)
+RPi.GPIO; sys_platform == "linux"
+adafruit-blinka; sys_platform == "linux"
+adafruit-circuitpython-htu21d; sys_platform == "linux"
+adafruit-circuitpython-mcp3xxx; sys_platform == "linux"
